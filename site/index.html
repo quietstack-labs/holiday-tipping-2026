@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holiday Tipping Guide 2026: How Much to Tip for the Holidays (Free Calculator)</title>
+<meta name="description" content="How much to tip for the holidays in 2026: mail carrier, nanny, house cleaner, teacher, doorman and more. Free calculator adds up your holiday tipping budget. Print or download CSV.">
+<link rel="canonical" href="https://quietstack-labs.github.io/holiday-tipping-2026/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1f5f4a">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://quietstack-labs.github.io/holiday-tipping-2026/">
+<meta property="og:site_name" content="QuietStack Labs">
+<meta property="og:title" content="Holiday Tipping Calculator 2026: how much to tip for the holidays">
+<meta property="og:description" content="Pick who you tip, see typical holiday tip ranges, and add up your total holiday tipping budget. Free, no sign-up, nothing stored.">
+<meta property="og:image" content="https://quietstack-labs.github.io/holiday-tipping-2026/img/cover-1280x720.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Holiday Tipping Calculator 2026">
+<meta name="twitter:description" content="Typical holiday tip ranges for your mail carrier, nanny, cleaner, teacher and more, added into one budget.">
+<meta name="twitter:image" content="https://quietstack-labs.github.io/holiday-tipping-2026/img/cover-1280x720.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%81%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Holiday Tipping Calculator 2026","url":"https://quietstack-labs.github.io/holiday-tipping-2026/","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","description":"Free holiday tipping guide and calculator. Choose the people you tip, see typical etiquette ranges, and total your holiday tipping budget. Runs in the browser; no data collection.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"QuietStack Labs","url":"https://quietstack-labs.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much should I tip for the holidays?","acceptedAnswer":{"@type":"Answer","text":"Common etiquette guidance is about one week's pay (or the cost of one visit) for people who work for you regularly, such as a nanny, house cleaner or dog walker, and a smaller fixed amount or a gift for others, such as a doorman, newspaper carrier or trash collectors. These are guidelines, not rules: adjust them to your budget and how often you use the service."}},
+{"@type":"Question","name":"Can I give my mail carrier cash or a gift card?","acceptedAnswer":{"@type":"Answer","text":"Not cash. USPS employees may accept a gift worth $20 or less per occasion, but they must not accept cash or cash equivalents, such as checks or Visa or American Express type gift cards. Snacks, a small gift or a store-specific gift card worth $20 or less are fine."}},
+{"@type":"Question","name":"How much should I give my child's teacher?","acceptedAnswer":{"@type":"Answer","text":"A small gift, often around $10 to $25, or a contribution to a group class gift is typical. Public school districts often have gift policies that cap the value of gifts to teachers or rule out cash and gift cards, so check your school's policy first. A thoughtful note from the student is always welcome."}},
+{"@type":"Question","name":"Do I have to tip everyone if money is tight this year?","acceptedAnswer":{"@type":"Answer","text":"No. Holiday tips are a thank-you, not an obligation. Focus on the people you rely on most, and for others a sincere card, baked goods or a small gift is a kind gesture. The calculator lets you set your own planned amount for each person."}},
+{"@type":"Question","name":"What does one week's pay mean for a house cleaner or dog walker?","acceptedAnswer":{"@type":"Answer","text":"It is what you normally pay them in a typical week. If your cleaner comes once a week for $150, one week's pay is $150. If you use the service every two weeks or less often, the cost of one visit is a common benchmark instead. The calculator works this out from the cost per visit you enter."}},
+{"@type":"Question","name":"Does this calculator store my information?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs in your browser. Your list is saved only in the share link (the part of the URL after the # sign, which browsers do not send to the server). There are no cookies, analytics or trackers."}}
+]}
+</script>
+<style>
+  :root { --acc:#1f5f4a; --acc-2:#174a3a; --red:#b23a48; --gold:#e2b04a; --bg:#f7f8f5; --txt:#1b1f1d; --muted:#56605b; --card:#ffffff; --line:#dde3de; --soft:#eaf1ec; --ok:#1f7a50; --err:#b3261e; --warn:#8a5a00; --input:#ffffff; --on-acc:#ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --acc:#7cc7ac; --acc-2:#9ad6c0; --red:#f08a97; --gold:#f0c66c; --bg:#111413; --txt:#ecf1ee; --muted:#a9b5af; --card:#1a1f1d; --line:#313a36; --soft:#222b27; --ok:#6fd3a0; --err:#ff8a80; --warn:#f0c66c; --input:#151917; --on-acc:#0d1a15; }
+  }
+  :root[data-theme="dark"] { --acc:#7cc7ac; --acc-2:#9ad6c0; --red:#f08a97; --gold:#f0c66c; --bg:#111413; --txt:#ecf1ee; --muted:#a9b5af; --card:#1a1f1d; --line:#313a36; --soft:#222b27; --ok:#6fd3a0; --err:#ff8a80; --warn:#f0c66c; --input:#151917; --on-acc:#0d1a15; }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--txt); line-height:1.55; }
+  a { color:var(--acc); }
+  .wrap { max-width:980px; margin:0 auto; padding:0 16px; }
+  .top { display:flex; justify-content:space-between; align-items:center; padding:14px 0; font-size:.9rem; }
+  .top a { color:var(--muted); text-decoration:none; }
+  .theme { background:none; border:1px solid var(--line); color:var(--muted); border-radius:999px; padding:6px 12px; cursor:pointer; font:inherit; }
+  h1 { font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15; margin:8px 0 8px; }
+  h1 span { color:var(--acc); }
+  .lede { color:var(--muted); font-size:1.08rem; margin:0 0 18px; max-width:700px; }
+  .badges { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 20px; padding:0; list-style:none; }
+  .badges li { background:var(--soft); border-radius:999px; padding:4px 12px; font-size:.85rem; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; box-shadow:0 6px 24px rgba(0,0,0,.05); }
+  .panel h2 { font-size:1.1rem; color:var(--txt); margin:0 0 10px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; }
+  .chip { font:inherit; font-size:.9rem; border:1.5px solid var(--line); background:var(--input); color:var(--txt); border-radius:999px; padding:6px 12px; cursor:pointer; }
+  .chip:hover { border-color:var(--acc); }
+  .chip b { color:var(--acc); }
+  label { font-weight:600; font-size:.85rem; color:var(--muted); display:block; margin-bottom:3px; }
+  input[type=text], input[type=number], select { width:100%; font:inherit; color:var(--txt); background:var(--input); border:1px solid var(--line); border-radius:9px; padding:8px 10px; }
+  input:focus, select:focus, button:focus-visible, a:focus-visible { outline:3px solid color-mix(in srgb, var(--acc) 45%, transparent); outline-offset:1px; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; font:inherit; font-weight:700; border-radius:10px; padding:11px 18px; border:2px solid var(--acc); background:var(--acc); color:var(--on-acc); cursor:pointer; text-decoration:none; }
+  .btn.alt { background:transparent; color:var(--acc); }
+  .btn.small { padding:7px 12px; font-size:.9rem; border-width:1.5px; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .empty { color:var(--muted); border:1.5px dashed var(--line); border-radius:12px; padding:18px; text-align:center; }
+  .items { list-style:none; margin:0; padding:0; display:grid; gap:12px; }
+  .item { border:1px solid var(--line); border-radius:12px; padding:14px; background:var(--card); }
+  .item-h { display:flex; justify-content:space-between; gap:10px; align-items:baseline; margin-bottom:10px; }
+  .item-h h3 { margin:0; font-size:1.02rem; }
+  .rm { background:none; border:none; color:var(--muted); cursor:pointer; font:inherit; font-size:.88rem; text-decoration:underline; }
+  .fields { display:grid; grid-template-columns:1.6fr 0.7fr 1.6fr 1.1fr 1.2fr 0.9fr; gap:10px; }
+  .fields .f[hidden] { display:none; }
+  .out { display:flex; flex-wrap:wrap; gap:6px 18px; align-items:baseline; margin-top:10px; font-size:.95rem; }
+  .out .range { font-weight:750; color:var(--acc); }
+  .out .warn { color:var(--warn); }
+  .note { color:var(--muted); font-size:.88rem; margin:6px 0 0; }
+  .note.rule { color:var(--warn); }
+  .totals { margin-top:16px; display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; }
+  .tot { background:var(--soft); border-radius:12px; padding:12px 14px; }
+  .tot span { display:block; color:var(--muted); font-size:.85rem; }
+  .tot b { font-size:1.45rem; }
+  .actions { margin-top:16px; }
+  .disclaim { color:var(--muted); font-size:.85rem; margin:14px 0 0; }
+  section { padding:38px 0 4px; }
+  section h2 { color:var(--acc); margin:0 0 14px; font-size:1.45rem; }
+  .tablewrap { overflow-x:auto; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  table { border-collapse:collapse; width:100%; font-size:.93rem; }
+  th, td { text-align:left; vertical-align:top; padding:9px 11px; border-bottom:1px solid var(--line); }
+  thead th { background:var(--soft); }
+  table.guide td:last-child { color:var(--muted); min-width:220px; }
+  .callout { border-left:4px solid var(--gold); background:var(--card); border-radius:0 12px 12px 0; padding:12px 16px; margin:0 0 12px; }
+  .callout b { display:block; margin-bottom:2px; }
+  .cta { border:2px solid var(--acc); background:var(--card); border-radius:16px; padding:22px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); gap:20px; align-items:center; }
+  .cta img { width:100%; height:auto; border-radius:10px; border:1px solid var(--line); }
+  .cta h2 { margin:0 0 6px; color:var(--txt); }
+  .cta p { margin:0 0 10px; color:var(--muted); }
+  .cta ul { margin:0 0 12px; padding-left:18px; color:var(--muted); }
+  .tag { display:inline-block; font-size:.75rem; font-weight:700; background:var(--gold); color:#3a2a00; border-radius:6px; padding:2px 8px; margin-bottom:8px; }
+  .more { margin-top:16px; display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
+  .more a { display:block; border:1px solid var(--line); border-radius:12px; padding:14px 16px; background:var(--card); text-decoration:none; color:var(--txt); }
+  .more a span { display:block; color:var(--muted); font-size:.9rem; }
+  .more a b { color:var(--acc); }
+  details.faq { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin-bottom:10px; }
+  details.faq summary { font-weight:650; cursor:pointer; }
+  details.faq p { color:var(--muted); margin:8px 0 0; }
+  footer { color:var(--muted); font-size:.88rem; text-align:center; padding:36px 0 44px; }
+  .toast { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); background:var(--txt); color:var(--bg); padding:10px 16px; border-radius:999px; font-size:.92rem; opacity:0; pointer-events:none; transition:opacity .2s; }
+  .toast.on { opacity:1; }
+  #printSheet { display:none; }
+  @media (max-width:760px) {
+    .fields { grid-template-columns:1fr 1fr; }
+    .fields .f.wide { grid-column:1 / -1; }
+    .cta { grid-template-columns:1fr; }
+    .panel { padding:16px; }
+  }
+  @media print {
+    body { background:#fff; color:#000; }
+    .noprint, .top, section, footer, .toast, #tool { display:none !important; }
+    #printSheet { display:block !important; }
+    #printSheet table { font-size:11pt; }
+    #printSheet th, #printSheet td { border-bottom:1px solid #999; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top noprint"><a href="https://quietstack-labs.github.io/">QuietStack Labs</a><button class="theme" id="theme" type="button" aria-label="Toggle dark mode">Theme</button></div>
+</div>
+
+<main class="wrap">
+  <div id="tool">
+    <h1>Holiday Tipping Calculator <span>2026</span></h1>
+    <p class="lede">How much to tip for the holidays? Pick the people who help you all year, tell us how often you see them, and get a typical holiday tip range for each, plus your total holiday tipping budget.</p>
+    <ul class="badges" aria-label="Features">
+      <li>Free, no sign-up</li><li>Etiquette-based ranges</li><li>USPS gift rules built in</li><li>Print, CSV or share link</li><li>Nothing stored or tracked</li>
+    </ul>
+
+    <div class="panel">
+      <h2>1. Add who you tip</h2>
+      <div class="chips" id="chips" aria-label="Add a recipient"></div>
+      <div class="row" style="margin-bottom:18px">
+        <button class="btn small alt" type="button" id="exampleBtn">Load an example list</button>
+        <button class="btn small alt" type="button" id="clearBtn">Clear all</button>
+      </div>
+
+      <h2>2. Adjust each one</h2>
+      <p class="empty" id="empty">Nothing added yet. Tap a name above, or load the example.</p>
+      <ul class="items" id="items"></ul>
+
+      <div class="totals" aria-live="polite">
+        <div class="tot"><span>Typical range, total</span><b id="totRange">$0</b></div>
+        <div class="tot"><span>Your planned budget</span><b id="totPlanned">$0</b></div>
+        <div class="tot"><span>People on your list</span><b id="totPeople">0</b></div>
+      </div>
+      <p class="note rule" id="missingPay" hidden></p>
+
+      <div class="row actions">
+        <button class="btn" type="button" id="shareBtn">Copy share link</button>
+        <button class="btn alt" type="button" id="csvBtn">Download CSV</button>
+        <button class="btn alt" type="button" id="printBtn">Print</button>
+      </div>
+      <p class="disclaim">Ranges are rounded from commonly published holiday etiquette guidance. They are guidelines, not rules: tip what fits your budget and your relationship. The years-of-service and frequency adjustments are this calculator's own convention.</p>
+    </div>
+    <noscript><p class="callout">The calculator needs JavaScript (it runs only in your browser). The full tipping guide below works without it.</p></noscript>
+  </div>
+
+  <div id="printSheet">
+    <h1>Holiday tipping list 2026</h1>
+    <table><thead><tr><th>Recipient</th><th>People</th><th>Typical range (each)</th><th>Planned total</th><th>Form</th><th>Done</th></tr></thead><tbody id="printBody"></tbody></table>
+    <p id="printTotal"></p>
+    <p style="font-size:9pt">Etiquette guidelines, not rules. holiday-tipping-2026 by QuietStack Labs</p>
+  </div>
+
+  <section class="noprint" id="planner">
+    <div class="cta">
+      <img src="https://quietstack-labs.github.io/holiday-planner-2026/img/cover-1280x720.png" alt="Holiday Gift and Budget Planner 2026 cover" width="1280" height="720" loading="lazy">
+      <div>
+        <span class="tag">Cyber Week: 40% off with CYBER40</span>
+        <h2>Holiday Gift &amp; Budget Planner 2026</h2>
+        <p>Tips are one line of your December budget. If you want the rest in one place too:</p>
+        <ul>
+          <li>Gift list for 50 people with budget vs actual and bought / wrapped / delivered</li>
+          <li>Holiday budget, meal planner, cards, December events and a returns tracker</li>
+          <li>Excel / Google Sheets plus a 29-page printable planner</li>
+        </ul>
+        <p><b style="color:var(--txt)">$7</b>, or about $4.20 with code <b>CYBER40</b> through Cyber Week.</p>
+        <a class="btn" href="https://playmaster72.gumroad.com/l/holiday-planner-2026?offer_code=CYBER40">Get the planner (40% off)</a>
+      </div>
+    </div>
+    <div class="more">
+      <a href="https://quietstack-labs.github.io/secret-santa-kit-2026/"><b>Free Secret Santa generator</b><span>Draw names with exclusions and send private reveal links. No sign-up.</span></a>
+      <a href="https://playmaster72.gumroad.com/l/planner-2027"><b>2027 Life &amp; Money Planner</b><span>Set up next year's budget, goals and habits after the holidays.</span></a>
+    </div>
+  </section>
+
+  <section class="noprint" id="guide">
+    <h2>Holiday tipping guide 2026: how much to tip</h2>
+    <p>These are the amounts most often suggested in holiday etiquette guides, rounded for simplicity. People in high-cost cities often give toward the top of a range; if you see someone only occasionally or are new to them, the bottom is fine.</p>
+    <div class="callout"><b>Mail carriers (USPS)</b>USPS employees may accept a gift worth $20 or less per occasion. They must not accept cash or cash equivalents, which include checks and Visa/Amex-type gift cards that work like cash. Cookies, a small gift, or a store-specific gift card of $20 or less are fine.</div>
+    <div class="callout"><b>Teachers</b>Public school districts often have gift policies that cap what teachers may accept, and some rule out cash or gift cards. Check your school or district policy. A group class gift or a heartfelt note works almost everywhere.</div>
+    <div class="tablewrap">
+<!-- GUIDE:START -->
+<table class="guide"><thead><tr><th scope="col">Who</th><th scope="col">Typical holiday tip or gift</th><th scope="col">Form</th><th scope="col">Good to know</th></tr></thead><tbody>
+<tr><th scope="row">USPS mail carrier</th><td>A gift worth up to $20</td><td>Gift worth $20 or less. No cash or cash-like gift cards.</td><td>USPS employees may accept a gift worth $20 or less per occasion, but must not accept cash or cash equivalents such as checks or Visa/Amex-type gift cards. Snacks, a mug or a store-specific gift card of $20 or less are fine.</td></tr>
+<tr><th scope="row">Package delivery driver (UPS, FedEx, Amazon)</th><td>$10-$25 or a small gift</td><td>Small gift, or cash if allowed</td><td>Each company sets its own gift policy, and some discourage cash. A basket of snacks and drinks by the door is a common, policy-friendly alternative.</td></tr>
+<tr><th scope="row">Nanny (regular)</th><td>One week's pay plus a small gift (often from the kids)</td><td>Cash or check, plus a small gift</td><td>Long-serving, full-time nannies sometimes receive more. A handmade card or small gift from the children is a nice addition.</td></tr>
+<tr><th scope="row">Babysitter</th><td>One evening's pay, plus an optional small gift</td><td>Cash or check, or a gift</td><td>For a sitter you use only now and then, a small gift or card is plenty.</td></tr>
+<tr><th scope="row">House cleaner</th><td>Up to one week's pay (or the cost of one visit)</td><td>Cash or check</td><td>If a cleaning company sends different people, ask how tips reach the crew.</td></tr>
+<tr><th scope="row">Hairstylist or barber</th><td>Up to the cost of one service</td><td>Cash, check or a gift</td><td>If you see them only a couple of times a year, a normal tip at your December visit is enough.</td></tr>
+<tr><th scope="row">Dog walker</th><td>Up to one week's pay</td><td>Cash or check</td><td>Pet sitters you use only for trips: a small gift or a card is fine.</td></tr>
+<tr><th scope="row">Pet groomer</th><td>Up to the cost of one session</td><td>Cash or a gift</td><td></td></tr>
+<tr><th scope="row">Personal trainer</th><td>Up to the cost of one session</td><td>Cash or a gift (check gym policy)</td><td>Some gyms do not let staff trainers accept cash; a gift works instead.</td></tr>
+<tr><th scope="row">Lawn care or snow removal</th><td>Up to the cost of one visit (per crew)</td><td>Cash or check</td><td>Tip the crew you see regularly; for a large company, ask whether tips reach the workers.</td></tr>
+<tr><th scope="row">Pool cleaner</th><td>Up to the cost of one visit</td><td>Cash or check</td><td></td></tr>
+<tr><th scope="row">Teacher</th><td>A gift around $10-$25, or chip in for a class gift</td><td>Gift or gift card (not cash); group gifts are common</td><td>Public school districts often have gift policies that cap the value of gifts to teachers (and some ban cash or gift cards). Check your school or district policy first. A heartfelt note from the student is always welcome.</td></tr>
+<tr><th scope="row">Daycare staff</th><td>$25-$70 per caregiver, often with a small gift from the child</td><td>Cash, gift card or gift (check center policy)</td><td>Some centers have gift policies or collect a pooled gift. Ask the director.</td></tr>
+<tr><th scope="row">Building doorman or concierge</th><td>$25-$100 each, depending on how much they help you</td><td>Cash in a card</td><td>Customs vary a lot by city and building. Ask a neighbor what is typical.</td></tr>
+<tr><th scope="row">Building superintendent</th><td>$50-$100, more if they help often</td><td>Cash in a card</td><td>Customs vary a lot by city and building.</td></tr>
+<tr><th scope="row">Trash and recycling collectors</th><td>$10-$30 each</td><td>Cash or a gift (check local rules)</td><td>Some cities and private haulers do not allow workers to accept cash or gifts. Check your city or hauler's rules first.</td></tr>
+<tr><th scope="row">Newspaper carrier</th><td>$10-$30</td><td>Cash or check</td><td></td></tr>
+<tr><th scope="row">Home health aide or caregiver</th><td>A thoughtful gift; cash only if their agency allows it</td><td>Gift (agencies often prohibit cash)</td><td>Many home care agencies bar staff from accepting cash. Ask the agency what is allowed.</td></tr>
+</tbody></table>
+<!-- GUIDE:END -->
+    </div>
+  </section>
+
+  <section class="noprint" id="how">
+    <h2>How the calculator works</h2>
+    <ol>
+      <li><b>Fixed-range recipients</b> (mail carrier, doorman, teacher, trash collectors and so on) start from the typical range above.</li>
+      <li><b>Pay-based recipients</b> (nanny, house cleaner, dog walker, hairstylist, trainer and so on) use what you pay them. For a weekly service, one week's pay is the cost per visit times visits per week; otherwise it is the cost of one visit.</li>
+      <li><b>How often</b> you see a fixed-range recipient scales their range (occasional is about half). <b>Years of service</b> nudges the range down a little for someone new and up for 5+ years.</li>
+      <li>Amounts are rounded to the nearest $5. The USPS range never goes above $20.</li>
+      <li>Your <b>planned</b> amount starts at the middle of the range. Type your own number to override it. Totals update instantly.</li>
+    </ol>
+  </section>
+
+  <section class="noprint" id="faq">
+    <h2>FAQ</h2>
+    <details class="faq"><summary>How much should I tip for the holidays?</summary><p>Common etiquette guidance is about one week's pay (or the cost of one visit) for people who work for you regularly, such as a nanny, house cleaner or dog walker, and a smaller fixed amount or a gift for others, such as a doorman, newspaper carrier or trash collectors. These are guidelines, not rules: adjust them to your budget and how often you use the service.</p></details>
+    <details class="faq"><summary>Can I give my mail carrier cash or a gift card?</summary><p>Not cash. USPS employees may accept a gift worth $20 or less per occasion, but they must not accept cash or cash equivalents, such as checks or Visa or American Express type gift cards. Snacks, a small gift or a store-specific gift card worth $20 or less are fine.</p></details>
+    <details class="faq"><summary>How much should I give my child's teacher?</summary><p>A small gift, often around $10 to $25, or a contribution to a group class gift is typical. Public school districts often have gift policies that cap the value of gifts to teachers or rule out cash and gift cards, so check your school's policy first. A thoughtful note from the student is always welcome.</p></details>
+    <details class="faq"><summary>Do I have to tip everyone if money is tight this year?</summary><p>No. Holiday tips are a thank-you, not an obligation. Focus on the people you rely on most, and for others a sincere card, baked goods or a small gift is a kind gesture. The calculator lets you set your own planned amount for each person.</p></details>
+    <details class="faq"><summary>What does one week's pay mean for a house cleaner or dog walker?</summary><p>It is what you normally pay them in a typical week. If your cleaner comes once a week for $150, one week's pay is $150. If you use the service every two weeks or less often, the cost of one visit is a common benchmark instead. The calculator works this out from the cost per visit you enter.</p></details>
+    <details class="faq"><summary>Does this calculator store my information?</summary><p>No. Everything runs in your browser. Your list is saved only in the share link (the part of the URL after the # sign, which browsers do not send to the server). There are no cookies, analytics or trackers.</p></details>
+  </section>
+</main>
+
+<footer class="noprint">
+  <div class="wrap">
+    Holiday Tipping Calculator 2026 by <a href="https://quietstack-labs.github.io/">QuietStack Labs</a> · No cookies, no analytics, no data collection · <a href="https://github.com/quietstack-labs/holiday-tipping-2026">Source</a>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="tipping.js"></script>
+<script>
+(function () {
+  "use strict";
+  var T = window.HolidayTips, $ = function (id) { return document.getElementById(id); };
+  var rows = [];
+  var EXAMPLE = [
+    { id: "mail" }, { id: "pkg" }, { id: "clean", pay: 140, freq: "b" }, { id: "dog", pay: 20, visits: 5 },
+    { id: "teacher", count: 2 }, { id: "trash", count: 2 }, { id: "hair", pay: 60, freq: "m", tenure: "l" }
+  ];
+
+  // ---------- theme
+  var root = document.documentElement;
+  try { var saved = localStorage.getItem("ht-theme"); if (saved) root.setAttribute("data-theme", saved); } catch (e) {}
+  $("theme").addEventListener("click", function () {
+    var dark = root.getAttribute("data-theme") ? root.getAttribute("data-theme") === "dark"
+      : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var next = dark ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("ht-theme", next); } catch (e) {}
+  });
+
+  function toast(t) {
+    var el = $("toast"); el.textContent = t; el.classList.add("on");
+    clearTimeout(toast._t); toast._t = setTimeout(function () { el.classList.remove("on"); }, 1800);
+  }
+  function copy(text, done) {
+    function fallback() {
+      var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", "");
+      ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); toast(done); } catch (e) { window.prompt("Copy this link:", text); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { toast(done); }, fallback);
+    else fallback();
+  }
+  function money(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
+  function el(tag, attrs, text) {
+    var e = document.createElement(tag);
+    for (var k in attrs) if (Object.prototype.hasOwnProperty.call(attrs, k)) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function select(list, value) {
+    var s = el("select");
+    list.forEach(function (o) { var op = el("option", { value: o.id }, o.label); if (o.id === value) op.selected = true; s.appendChild(op); });
+    return s;
+  }
+  function field(label, input, cls) {
+    var w = el("div", { "class": "f" + (cls ? " " + cls : "") }), id = "f" + Math.random().toString(36).slice(2, 9);
+    input.id = id; w.appendChild(el("label", { "for": id }, label)); w.appendChild(input); return w;
+  }
+
+  // ---------- chips
+  T.CATALOG.forEach(function (c) {
+    var b = el("button", { type: "button", "class": "chip" });
+    b.appendChild(el("b", null, "+ ")); b.appendChild(document.createTextNode(c.label));
+    b.addEventListener("click", function () { add(T.newRow(c.id)); });
+    $("chips").appendChild(b);
+  });
+
+  function add(row) {
+    if (rows.length >= T.MAX_ROWS) return toast("That's the maximum of " + T.MAX_ROWS + " lines");
+    rows.push(row); render(); save();
+    var items = $("items").children; if (items.length) items[items.length - 1].querySelector("input,select").focus();
+  }
+
+  // ---------- rows
+  var views = [];
+  function render() {
+    var ul = $("items"); ul.textContent = ""; views = [];
+    $("empty").hidden = rows.length > 0;
+    rows.forEach(function (r, i) {
+      var c = T.byId(r.id), li = el("li", { "class": "item" }), v = { li: li };
+      var h = el("div", { "class": "item-h" });
+      h.appendChild(el("h3", null, c.label));
+      var rm = el("button", { type: "button", "class": "rm", "aria-label": "Remove " + c.label }, "Remove");
+      rm.addEventListener("click", function () { rows.splice(i, 1); render(); save(); });
+      h.appendChild(rm); li.appendChild(h);
+
+      var f = el("div", { "class": "fields" });
+      v.label = el("input", { type: "text", maxlength: "40", placeholder: c.id === "other" ? "Who?" : "Optional, e.g. Maria" }); v.label.value = r.label;
+      v.count = el("input", { type: "number", min: "1", max: "20", step: "1", inputmode: "numeric" }); v.count.value = r.count;
+      v.freq = select(T.FREQ, r.freq);
+      v.tenure = select(T.TENURE, r.tenure);
+      v.pay = el("input", { type: "number", min: "0", step: "1", inputmode: "decimal", placeholder: "$" }); v.pay.value = r.pay || "";
+      v.visits = el("input", { type: "number", min: "1", max: "7", step: "1", inputmode: "numeric" }); v.visits.value = r.visits;
+      v.planned = el("input", { type: "number", min: "0", step: "5", inputmode: "decimal" }); v.planned.value = r.planned == null ? "" : r.planned;
+      f.appendChild(field(c.id === "other" ? "Name" : "Name or note", v.label, "wide"));
+      f.appendChild(field("People", v.count));
+      f.appendChild(field("How often", v.freq));
+      f.appendChild(field("Years", v.tenure));
+      if (c.basis === "pay") {
+        f.appendChild(field(c.payLabel, v.pay));
+        if (c.unit === "week") { v.visitsWrap = field("Per week", v.visits); f.appendChild(v.visitsWrap); }
+      }
+      f.appendChild(field("Planned each", v.planned));
+      li.appendChild(f);
+
+      var out = el("div", { "class": "out" });
+      v.range = el("span", { "class": "range" }); v.total = el("span"); v.form = el("span", { "class": "note" }, c.form);
+      out.appendChild(v.range); out.appendChild(v.total); out.appendChild(v.form); li.appendChild(out);
+      if (c.note) li.appendChild(el("p", { "class": "note" + (c.id === "mail" || c.id === "teacher" ? " rule" : "") }, c.note));
+
+      [v.label, v.count, v.freq, v.tenure, v.pay, v.visits, v.planned].forEach(function (inp) {
+        inp.addEventListener("input", function () { read(i, v); refresh(); save(); });
+        inp.addEventListener("change", function () { read(i, v); refresh(); save(); });
+      });
+      views.push(v); ul.appendChild(li);
+    });
+    refresh();
+  }
+  function read(i, v) {
+    rows[i] = T.normRow({ id: rows[i].id, label: v.label.value, count: v.count.value, freq: v.freq.value, tenure: v.tenure.value,
+      pay: v.pay.value, visits: v.visits.value, planned: v.planned.value === "" ? null : v.planned.value });
+  }
+  function refresh() {
+    var t = T.computeTotals(rows);
+    t.rows.forEach(function (c, i) {
+      var v = views[i]; if (!v) return;
+      if (v.visitsWrap) v.visitsWrap.hidden = c.row.freq !== "w";
+      if (c.needsPay) { v.range.textContent = "Enter " + c.item.payLabel.toLowerCase() + " to see a range"; v.range.className = "range warn"; }
+      else { v.range.textContent = "Typical: " + money(c.lo) + (c.hi !== c.lo ? "-" + money(c.hi) : "") + " each" + (c.capped ? " (USPS $20 limit)" : ""); v.range.className = "range"; }
+      v.planned.placeholder = String(c.plannedEach);
+      v.total.textContent = "Planned: " + money(c.plannedTotal) + (c.row.count > 1 ? " for " + c.row.count : "");
+    });
+    $("totRange").textContent = money(t.lo) + (t.hi !== t.lo ? "-" + money(t.hi) : "");
+    $("totPlanned").textContent = money(t.planned);
+    $("totPeople").textContent = t.people;
+    $("missingPay").hidden = !t.missingPay;
+    $("missingPay").textContent = t.missingPay ? t.missingPay + " pay-based line(s) need what you pay them before they count toward the totals." : "";
+    // print sheet
+    var pb = $("printBody"); pb.textContent = "";
+    t.rows.forEach(function (c) {
+      var tr = el("tr");
+      [c.item.label + (c.row.label ? " (" + c.row.label + ")" : ""), c.row.count, c.needsPay ? "-" : money(c.lo) + "-" + money(c.hi), money(c.plannedTotal), c.item.form, "☐"]
+        .forEach(function (x) { tr.appendChild(el("td", null, String(x))); });
+      pb.appendChild(tr);
+    });
+    $("printTotal").textContent = "Typical range: " + money(t.lo) + "-" + money(t.hi) + " · Planned budget: " + money(t.planned) + " · " + t.people + " people";
+  }
+
+  // ---------- URL state
+  function shareURL() { return location.href.split("#")[0] + (rows.length ? "#s=" + T.encodeState(rows) : ""); }
+  var saveT;
+  function save() { clearTimeout(saveT); saveT = setTimeout(function () { history.replaceState(null, "", shareURL()); }, 250); }
+  function load() {
+    var h = location.hash || "";
+    if (/^#s=/.test(h)) { var r = T.decodeState(h.slice(1)); if (r) { rows = r; } else toast("That share link looks incomplete"); }
+    render();
+  }
+  window.addEventListener("hashchange", function () { var r = T.decodeState((location.hash || "").slice(1)); if (r) { rows = r; render(); } });
+
+  $("exampleBtn").addEventListener("click", function () { rows = EXAMPLE.map(function (x) { var r = T.newRow(x.id); for (var k in x) r[k] = x[k]; return T.normRow(r); }); render(); save(); });
+  $("clearBtn").addEventListener("click", function () { if (!rows.length || window.confirm("Remove everyone from the list?")) { rows = []; render(); save(); } });
+  $("shareBtn").addEventListener("click", function () { if (!rows.length) return toast("Add someone first"); copy(shareURL(), "Share link copied"); });
+  $("printBtn").addEventListener("click", function () { if (!rows.length) return toast("Add someone first"); window.print(); });
+  $("csvBtn").addEventListener("click", function () {
+    if (!rows.length) return toast("Add someone first");
+    var blob = new Blob(["﻿" + T.toCSV(rows)], { type: "text/csv;charset=utf-8" });
+    var a = el("a", { href: URL.createObjectURL(blob), download: "holiday-tipping-2026.csv" });
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  });
+  load();
+})();
+</script>
+</body>
+</html>
