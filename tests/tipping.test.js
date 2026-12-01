@@ -135,9 +135,9 @@ test("index.html has SEO essentials and funnel links", () => {
   const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
   assert.deepEqual(ld.map((x) => x["@type"]), ["WebApplication", "FAQPage"]);
   assert.ok(ld[1].mainEntity.length >= 5 && ld[1].mainEntity.length <= 6);
-  assert.ok(html.includes("https://playmaster72.gumroad.com/l/holiday-planner-2026?offer_code=CYBER40"));
+  assert.ok(html.includes("https://quietstack-labs.github.io/holiday-tipping-2026/"));
   assert.ok(html.includes("https://quietstack-labs.github.io/secret-santa-kit-2026/"));
-  assert.ok(html.includes("https://playmaster72.gumroad.com/l/planner-2027"));
+  assert.ok(html.includes("https://quietstack-labs.github.io/calendar-2027/"));
   assert.ok(!/google-analytics|gtag\(|googletagmanager|facebook\.net|plausible/i.test(html));
 });
 
